@@ -1,0 +1,7 @@
+design\pageObject\LandingPage.class
+design\pageObject\OrderPage.class
+design\AbstractComponenets\AbstractComponent.class
+design\pageObject\CheckoutCart.class
+design\pageObject\AddToCart.class
+design\pageObject\confirmationPage.class
+design\pageObject\productCatalogue.class
