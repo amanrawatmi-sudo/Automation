@@ -22,7 +22,7 @@ public class errorValidationsTest extends BaseTest{
 		// TODO Auto-generated method stub
         landingPage.loginApplication("amanrawa00i@gmail.com", "1Amshyrawat@");
         //ng-tns-c4-4 ng-star-inserted ng-trigger ng-trigger-flyInOut ngx-toastr toast-error
-        Assert.assertEquals("Incorrect email  password.",landingPage.getErrorMessage());// Removed or to fail this to get screenshot example
+        Assert.assertEquals("Incorrect email or password.",landingPage.getErrorMessage());// Removed or to fail this to get screenshot example
 }
 	@Test
 	public void productErrorValidation() throws IOException, InterruptedException {
